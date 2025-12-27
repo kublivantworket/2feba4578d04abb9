@@ -1,0 +1,13 @@
+Video URL:
+https://kublivantworket.github.io/player/?list=https://raw.githubusercontent.com/kublivantworket/2feba4578d04abb9/refs/heads/master/github_master.m3u8
+
+Embed Code:
+<iframe src="https://kublivantworket.github.io/player/?list=https://raw.githubusercontent.com/kublivantworket/2feba4578d04abb9/refs/heads/master/github_master.m3u8" width="800" height="450" frameborder="0" allowfullscreen></iframe>
+
+Thumbnail URL:
+https://i.ibb.co/LhxcCDBm/Toonworld4all-Dragon-Ball-Super-Ep-79-BD-720p-x265-10bit-Multi-Audio-ESubs-thumbnail.jpg
+
+Subtitles:
+  - eng (Songs & Signs (Dub)): https://pub-02a3a857ed68473582dbf7ab469a3932.r2.dev/subtitles/5b8437f6828b285d_eng_0.ass
+  - eng (Closed Captions (Dub)): https://pub-02a3a857ed68473582dbf7ab469a3932.r2.dev/subtitles/5fc18c05e0e25173_eng_1.ass
+  - eng (Crunchyroll (RH)): https://pub-02a3a857ed68473582dbf7ab469a3932.r2.dev/subtitles/6df289c5b5e2bc09_eng_2.ass
